@@ -2,7 +2,7 @@
 
 **An AI software team for Claude Code, designed like a real IT company.**
 
-I built Senior Dev Agents to give myself a full dev team I can call on from one place: people who understand a tool, scope it, design it, build it, test it, secure it and ship it. It's organized into **12 departments, 16 team leads and 64 specialist agents**, backed by **137 skills and 10 reviewer agents**, and it installs into Claude Code as a single plugin.
+I built Senior Dev Agents to give myself a full dev team I can call on from one place: people who understand a tool, scope it, design it, build it, test it, secure it and ship it. It's organized into **12 departments, 16 team leads and 64 specialist agents**, backed by **138 skills, 15 named lead agents run by Ramon, and 10 reviewer agents**, and it installs into Claude Code as a single plugin.
 
 ![The full Senior Dev Agents org chart](docs/images/org-chart-full.png)
 
@@ -36,6 +36,49 @@ Work moves through the departments in build order. Each department has named lea
 </tr>
 </table>
 
+## The build pipeline: named leads, run by Ramon
+
+![The build pipeline: Ramon runs the named leads stage by stage, with your OK at every arrow](docs/images/build-pipeline.png)
+
+Every lead on the org chart is a real agent you can call by name, and Ramon Villareal (Head of Engineering) runs them in order. Say **"Ramon, build this"** (or "run the dev pipeline") for a full run, or call one lead directly, for example **"ask Miguel to review this design"** or `@angelica-security-audit-lead`.
+
+```
+1 Planning      Bea (research, if needed) → Paolo (requirements) → Andrea (plan)
+2 Architecture  Miguel
+3 Design        Camille (UX) → Joaquin (UI)
+4 Build         Patricia (front end) | Kristine (data, auth) → Rafael (back end) | Jasmine (mobile), side by side
+                then Carlo joins them up
+5 Testing       the reviewer agents → Mark Anthony
+6 Security      Leandro (app security) → Angelica (audit)
+7 DevOps        Jerome
+```
+
+| Lead | Role | Agent |
+|---|---|---|
+| Ramon Villareal | Head of Engineering, runs the pipeline | `ramon-head-of-engineering` (skill) |
+| Bea Villanueva | Research Lead | `bea-research-lead` |
+| Paolo Reyes | Business Analysis Lead | `paolo-business-analysis-lead` |
+| Andrea Dela Cruz | Product Lead | `andrea-product-lead` |
+| Miguel Bautista | Chief Architect | `miguel-chief-architect` |
+| Camille Mendoza | UX Design Lead | `camille-ux-design-lead` |
+| Joaquin Ramos | UI Design Lead | `joaquin-ui-design-lead` |
+| Patricia Aquino | Front End Lead | `patricia-front-end-lead` |
+| Kristine Navarro | Data & Auth Lead | `kristine-data-auth-lead` |
+| Rafael Garcia | Back End Lead | `rafael-back-end-lead` |
+| Jasmine Castillo | Mobile Lead | `jasmine-mobile-lead` |
+| Carlo Mercado | Full Stack Lead | `carlo-full-stack-lead` |
+| Mark Anthony Torres | QA Lead | `mark-anthony-qa-lead` |
+| Leandro Pascual | Application Security Lead | `leandro-appsec-lead` |
+| Angelica Domingo | Security Audit Lead | `angelica-security-audit-lead` |
+| Jerome Salazar | DevOps Lead | `jerome-devops-lead` |
+
+- **Linked by handoff files.** Each lead writes a handoff to `docs/pipeline/` in your project (what was decided, what was built, what the next lead needs, open questions). The next lead reads every earlier file first.
+- **You approve every stage.** After each stage Ramon shows a short summary with his own review and asks: approve, send back with notes, or stop. A run can stop and resume from `docs/pipeline/00-status.md`.
+- **Build runs side by side.** Miguel writes the API contract first; Patricia, Kristine and Rafael, and Jasmine build against it at the same time, and Carlo joins the parts up.
+- **Security runs all the way through.** Miguel writes the threat model, every build lead does a security pass on their own changes, and Leandro and Angelica audit before release.
+- **Failures go back to their owner.** Failed tests or Critical/High findings go back to the lead who owns them, then testing and security run again. Only you can accept a risk.
+- **Nothing ships without your go.** Jerome prepares the release; the production deploy waits for your explicit OK.
+
 ## What I designed
 
 - **The org structure:** 12 departments, 16 leads and 64 roles, each mapped to the skills that agent needs. See [`docs/team-hierarchy.md`](docs/team-hierarchy.md) and [`docs/team-skills-table.md`](docs/team-skills-table.md).
@@ -63,8 +106,8 @@ A few skills include scripts that run only when an agent uses that skill, and Cl
 
 | Path | What it is |
 |---|---|
-| `skills/` | 137 skills, including `senior-dev-team` (the team rules) |
-| `agents/` | 10 reviewer and auditor agents |
+| `skills/` | 138 skills, including `senior-dev-team` (the team rules) and `ramon-head-of-engineering` (the pipeline orchestrator) |
+| `agents/` | 15 named lead agents (the pipeline) and 10 reviewer and auditor agents |
 | `.claude-plugin/` | Plugin and marketplace files |
 | `docs/` | Org chart, skills table, tech stack and screenshots |
 | `THIRD_PARTY_NOTICES.md`, `licenses/` | Credits and licenses for every skill source |

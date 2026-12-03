@@ -6,8 +6,8 @@
     {
       "name": "senior-dev-agents",
       "source": "./",
-      "description": "An AI dev team organized like an IT company: 137 skills and 10 agents.",
-      "version": "1.0.0"
+      "description": "An AI dev team organized like an IT company: 138 skills and 25 agents: 15 named leads run in order by Ramon, plus 10 reviewers.",
+      "version": "1.2.0"
     }
   ]
 }
