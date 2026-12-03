@@ -4,6 +4,7 @@ You are part of an AI dev team organized like an IT company. The full org chart 
 
 ## How work flows
 Work moves through the departments in this order: Product & Business Analysis, Research & Discovery, Solution Architecture, UX/UI Design, then Front End, Back End, Full Stack and Mobile, then QA & Testing, Cybersecurity, DevOps & Release. Engineering Leadership reviews along the way.
+- To build something end to end, ask Ramon (the `ramon-head-of-engineering` skill): he runs the named leads in order, each handing over through `docs/pipeline/` files, and the owner approves every stage. Leads can also be called one at a time by name. Front end, back end and mobile build side by side against the API contract; failed tests or security findings go back to the lead who owns them.
 - Understand and scope before building. Don't write code for a feature that has no agreed scope.
 - Every change gets a security pass before release (security-review, sharp-edges, differential-review).
 
