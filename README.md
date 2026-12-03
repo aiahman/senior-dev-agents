@@ -32,7 +32,7 @@ Work moves through the departments in build order. Each department has named lea
 <table>
 <tr>
 <td width="50%"><img src="docs/images/department-cybersecurity.png" alt="Cybersecurity department view"><br><sub>Each department has its own view. Cybersecurity has two leads and ten specialists.</sub></td>
-<td width="50%"><img src="docs/images/agent-skills-panel.png" alt="Agent skills panel"><br><sub>Clicking an agent shows its skills and what each one does.</sub></td>
+<td width="50%"><img src="docs/images/agent-skills-panel.png" alt="Agent skills panel"><br><sub>Clicking a lead shows how to call them, their pipeline step and their skills.</sub></td>
 </tr>
 </table>
 
