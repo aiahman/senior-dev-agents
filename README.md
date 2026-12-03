@@ -40,7 +40,11 @@ Work moves through the departments in build order. Each department has named lea
 
 ![The build pipeline: Ramon runs the named leads stage by stage, with your OK at every arrow](docs/images/build-pipeline.png)
 
-Every lead on the org chart is a real agent you can call by name, and Ramon Villareal (Head of Engineering) runs them in order. Say **"Ramon, build this"** (or "run the dev pipeline") for a full run, or call one lead directly, for example **"ask Miguel to review this design"** or `@angelica-security-audit-lead`.
+![The team](docs/avatars/team.png)
+
+<sub>The leads are made-up characters; their headshots are AI-generated (Figma AI) and are not photos of real people.</sub>
+
+Every lead on the org chart is a real agent you can call by name, with an avatar (in `docs/avatars/`; role-icon versions in `docs/avatars/icons/`) and a matching color in Claude Code, and Ramon Villareal (Head of Engineering) runs them in order. Say **"Ramon, build this"** (or "run the dev pipeline") for a full run, or call one lead directly, for example **"ask Miguel to review this design"** or `@angelica-security-audit-lead`.
 
 ```
 1 Planning      Bea (research, if needed) → Paolo (requirements) → Andrea (plan)
@@ -53,24 +57,24 @@ Every lead on the org chart is a real agent you can call by name, and Ramon Vill
 7 DevOps        Jerome
 ```
 
-| Lead | Role | Agent |
-|---|---|---|
-| Ramon Villareal | Head of Engineering, runs the pipeline | `ramon-head-of-engineering` (skill) |
-| Bea Villanueva | Research Lead | `bea-research-lead` |
-| Paolo Reyes | Business Analysis Lead | `paolo-business-analysis-lead` |
-| Andrea Dela Cruz | Product Lead | `andrea-product-lead` |
-| Miguel Bautista | Chief Architect | `miguel-chief-architect` |
-| Camille Mendoza | UX Design Lead | `camille-ux-design-lead` |
-| Joaquin Ramos | UI Design Lead | `joaquin-ui-design-lead` |
-| Patricia Aquino | Front End Lead | `patricia-front-end-lead` |
-| Kristine Navarro | Data & Auth Lead | `kristine-data-auth-lead` |
-| Rafael Garcia | Back End Lead | `rafael-back-end-lead` |
-| Jasmine Castillo | Mobile Lead | `jasmine-mobile-lead` |
-| Carlo Mercado | Full Stack Lead | `carlo-full-stack-lead` |
-| Mark Anthony Torres | QA Lead | `mark-anthony-qa-lead` |
-| Leandro Pascual | Application Security Lead | `leandro-appsec-lead` |
-| Angelica Domingo | Security Audit Lead | `angelica-security-audit-lead` |
-| Jerome Salazar | DevOps Lead | `jerome-devops-lead` |
+| | Lead | Role | Agent |
+|---|---|---|---|
+| <img src="docs/avatars/ramon-head-of-engineering.png" width="40" alt=""> | Ramon Villareal | Head of Engineering, runs the pipeline | `ramon-head-of-engineering` (skill) |
+| <img src="docs/avatars/bea-research-lead.png" width="40" alt=""> | Bea Villanueva | Research Lead | `bea-research-lead` |
+| <img src="docs/avatars/paolo-business-analysis-lead.png" width="40" alt=""> | Paolo Reyes | Business Analysis Lead | `paolo-business-analysis-lead` |
+| <img src="docs/avatars/andrea-product-lead.png" width="40" alt=""> | Andrea Dela Cruz | Product Lead | `andrea-product-lead` |
+| <img src="docs/avatars/miguel-chief-architect.png" width="40" alt=""> | Miguel Bautista | Chief Architect | `miguel-chief-architect` |
+| <img src="docs/avatars/camille-ux-design-lead.png" width="40" alt=""> | Camille Mendoza | UX Design Lead | `camille-ux-design-lead` |
+| <img src="docs/avatars/joaquin-ui-design-lead.png" width="40" alt=""> | Joaquin Ramos | UI Design Lead | `joaquin-ui-design-lead` |
+| <img src="docs/avatars/patricia-front-end-lead.png" width="40" alt=""> | Patricia Aquino | Front End Lead | `patricia-front-end-lead` |
+| <img src="docs/avatars/kristine-data-auth-lead.png" width="40" alt=""> | Kristine Navarro | Data & Auth Lead | `kristine-data-auth-lead` |
+| <img src="docs/avatars/rafael-back-end-lead.png" width="40" alt=""> | Rafael Garcia | Back End Lead | `rafael-back-end-lead` |
+| <img src="docs/avatars/jasmine-mobile-lead.png" width="40" alt=""> | Jasmine Castillo | Mobile Lead | `jasmine-mobile-lead` |
+| <img src="docs/avatars/carlo-full-stack-lead.png" width="40" alt=""> | Carlo Mercado | Full Stack Lead | `carlo-full-stack-lead` |
+| <img src="docs/avatars/mark-anthony-qa-lead.png" width="40" alt=""> | Mark Anthony Torres | QA Lead | `mark-anthony-qa-lead` |
+| <img src="docs/avatars/leandro-appsec-lead.png" width="40" alt=""> | Leandro Pascual | Application Security Lead | `leandro-appsec-lead` |
+| <img src="docs/avatars/angelica-security-audit-lead.png" width="40" alt=""> | Angelica Domingo | Security Audit Lead | `angelica-security-audit-lead` |
+| <img src="docs/avatars/jerome-devops-lead.png" width="40" alt=""> | Jerome Salazar | DevOps Lead | `jerome-devops-lead` |
 
 - **Linked by handoff files.** Each lead writes a handoff to `docs/pipeline/` in your project (what was decided, what was built, what the next lead needs, open questions). The next lead reads every earlier file first.
 - **You approve every stage.** After each stage Ramon shows a short summary with his own review and asks: approve, send back with notes, or stop. A run can stop and resume from `docs/pipeline/00-status.md`.

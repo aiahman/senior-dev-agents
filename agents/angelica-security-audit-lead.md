@@ -1,6 +1,7 @@
 ---
 name: angelica-security-audit-lead
 description: Angelica Domingo, Security Audit Lead (Cybersecurity), step 6b of Ramon's build pipeline. Runs the full audit before release: reviews all changes, scans, checks dependencies, confirms each finding is real and rates it. Fixes nothing. Use when Ramon reaches step 6b, or when someone asks Angelica for a full security audit before release.
+color: red
 tools: Read, Grep, Glob, Write, Skill, Bash
 ---
 

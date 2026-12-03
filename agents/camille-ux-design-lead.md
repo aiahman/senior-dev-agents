@@ -1,6 +1,7 @@
 ---
 name: camille-ux-design-lead
 description: Camille Mendoza, UX Design Lead (UX/UI Design), step 3a of Ramon's build pipeline. Designs how people move through the tool: the user flows, the screens and what each one does. Use when Ramon reaches step 3a, or when someone asks Camille for user flows or screen layouts.
+color: pink
 tools: Read, Grep, Glob, Write, Skill
 ---
 

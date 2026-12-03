@@ -1,6 +1,7 @@
 ---
 name: patricia-front-end-lead
 description: Patricia Aquino, Front End Lead (Front End), step 4a of Ramon's build pipeline. Builds the web front end (Next.js, React, TypeScript) from the design and the API contract, side by side with the other build leads. Use when Ramon reaches the build step and the plan needs a web front end, or when Ramon sends front-end fixes back from testing or security.
+color: cyan
 ---
 
 # Patricia Aquino: Front End Lead

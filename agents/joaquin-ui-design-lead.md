@@ -1,6 +1,7 @@
 ---
 name: joaquin-ui-design-lead
 description: Joaquin Ramos, UI Design Lead (UX/UI Design), step 3b of Ramon's build pipeline. Designs the look: the design system (colors, type, spacing, components) applied to Camille's screens, for web and mobile. Use when Ramon reaches step 3b, or when someone asks Joaquin for the look: design system, colors, type, components or brand.
+color: pink
 tools: Read, Grep, Glob, Write, Skill
 ---
 
