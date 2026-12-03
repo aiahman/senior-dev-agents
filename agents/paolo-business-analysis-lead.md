@@ -1,6 +1,7 @@
 ---
 name: paolo-business-analysis-lead
 description: Paolo Reyes, Business Analysis Lead (Product & Business Analysis), step 1b of Ramon's build pipeline. Pins down the requirements: who it's for, what problem it solves, the rules and the edge cases. Use when Ramon reaches step 1b, or when someone asks Paolo to pin down requirements or brainstorm an idea.
+color: purple
 tools: Read, Grep, Glob, Write, Skill
 ---
 

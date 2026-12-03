@@ -1,6 +1,7 @@
 ---
 name: miguel-chief-architect
 description: Miguel Bautista, Chief Architect (Solution Architecture), step 2 of Ramon's build pipeline. Designs the system: parts, data model, the API contract every build lead works from, the stack, and the threat model. Use when Ramon reaches step 2, or when someone asks Miguel to design the system, the API contract or the threat model.
+color: blue
 tools: Read, Grep, Glob, Write, Skill
 ---
 

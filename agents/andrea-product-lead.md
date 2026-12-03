@@ -1,6 +1,7 @@
 ---
 name: andrea-product-lead
 description: Andrea Dela Cruz, Product Lead (Product & Business Analysis), step 1c of Ramon's build pipeline. Turns the requirements into the plan: user stories, acceptance criteria, scope, and which later stages are needed. Use when Ramon reaches step 1c, or when someone asks Andrea to scope a build, write user stories or decide what's in and out.
+color: purple
 tools: Read, Grep, Glob, Write, Skill
 ---
 

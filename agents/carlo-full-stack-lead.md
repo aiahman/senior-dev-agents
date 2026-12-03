@@ -1,6 +1,7 @@
 ---
 name: carlo-full-stack-lead
 description: Carlo Mercado, Full Stack Lead (Full Stack), step 4e of Ramon's build pipeline. Joins the parts: swaps the mocks for the real API, makes front end, back end and mobile work together end to end, and fixes what breaks between them. Use when Ramon reaches step 4e after the build leads finish, or when a testing or security item crosses more than one part.
+color: green
 ---
 
 # Carlo Mercado: Full Stack Lead
