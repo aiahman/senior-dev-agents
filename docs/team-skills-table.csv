@@ -159,7 +159,7 @@
 "158","andrea-product-lead (agent)","Step 1c: writes testable user stories, scope and which later steps are needed.","Product Lead (Andrea Dela Cruz)","Product & Business Analysis","aiahman/senior-dev-agents","Approved"
 "159","miguel-chief-architect (agent)","Step 2: writes the architecture, data model, API contract and threat model.","Chief Architect (Miguel Bautista)","Solution Architecture","aiahman/senior-dev-agents","Approved"
 "160","camille-ux-design-lead (agent)","Step 3a: draws the user flows and screens with their states and accessibility checks.","UX Design Lead (Camille Mendoza)","UX/UI Design","aiahman/senior-dev-agents","Approved"
-"161","joaquin-ui-design-lead (agent)","Step 3b: sets the design system as tokens and applies it to every screen.","UI Design Lead (Joaquin Ramos)","UX/UI Design","aiahman/senior-dev-agents","Approved"
+"161","joaquin-ui-design-lead (agent)","Step 3b: sets the design system as tokens, applies it to every screen, then drafts the teaser.","UI Design Lead (Joaquin Ramos)","UX/UI Design","aiahman/senior-dev-agents","Approved"
 "162","patricia-front-end-lead (agent)","Step 4a: builds the Next.js web front end against the API contract.","Front End Lead (Patricia Aquino)","Front End","aiahman/senior-dev-agents","Approved"
 "163","kristine-data-auth-lead (agent)","Step 4b: builds the database, migrations, login and access rules.","Data & Auth Lead (Kristine Navarro)","Back End","aiahman/senior-dev-agents","Approved"
 "164","rafael-back-end-lead (agent)","Step 4c: builds the API, jobs, email and payments exactly as the contract says.","Back End Lead (Rafael Garcia)","Back End","aiahman/senior-dev-agents","Approved"
@@ -169,3 +169,4 @@
 "168","leandro-appsec-lead (agent)","Step 6a: checks each threat-model control, logins, input handling and secrets.","Application Security Lead (Leandro Pascual)","Cybersecurity","aiahman/senior-dev-agents","Approved"
 "169","angelica-security-audit-lead (agent)","Step 6b: full audit, confirms and rates findings Critical to Low.","Security Audit Lead (Angelica Domingo)","Cybersecurity","aiahman/senior-dev-agents","Approved"
 "170","jerome-devops-lead (agent)","Step 7: CI, deploy steps, monitoring and rollback; deploys only on the owner's go.","DevOps Lead (Jerome Salazar)","DevOps & Release","aiahman/senior-dev-agents","Approved"
+"171","teaser (skill)","Added in v1.3.0. Drafts a one-page HTML preview and a 30-second video script from the approved design, with made-up data only.","UI Design Lead (Joaquin Ramos)","UX/UI Design","aiahman/senior-dev-agents","Approved"

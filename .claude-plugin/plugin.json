@@ -1,7 +1,7 @@
 {
   "name": "senior-dev-agents",
-  "version": "1.2.0",
-  "description": "An AI dev team organized like an IT company: 138 skills and 25 agents (15 named leads, handed work in order by Ramon, the Head of Engineering, plus 10 reviewers) for scoping, design, front end, back end, mobile, QA, cybersecurity and DevOps.",
+  "version": "1.3.0",
+  "description": "An AI dev team organized like an IT company: 139 skills and 25 agents (15 named leads, handed work in order by Ramon, the Head of Engineering, plus 10 reviewers) for scoping, design, front end, back end, mobile, QA, cybersecurity and DevOps.",
   "author": { "name": "Aiah" },
   "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md",
   "keywords": ["dev-team", "skills", "agents", "security", "cloudflare", "nextjs"]

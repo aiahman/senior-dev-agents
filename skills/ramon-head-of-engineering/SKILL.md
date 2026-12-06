@@ -27,7 +27,7 @@ Fails in 5 or 6 go back to the build lead who owns them, then 5 and 6 run again.
 | 1c | Andrea Dela Cruz, Product (`andrea-product-lead`) | `01-planning.md` |
 | 2 | Miguel Bautista, Chief Architect (`miguel-chief-architect`) | `02-architecture.md`, `api-contract.md`, `threat-model.md` |
 | 3a | Camille Mendoza, UX Design (`camille-ux-design-lead`) | `03a-ux.md` |
-| 3b | Joaquin Ramos, UI Design (`joaquin-ui-design-lead`) | `03-design.md` |
+| 3b | Joaquin Ramos, UI Design (`joaquin-ui-design-lead`) | `03-design.md`, `03-teaser.html`, `03-teaser-script.md` |
 | 4a | Patricia Aquino, Front End (`patricia-front-end-lead`) | `04a-frontend.md` |
 | 4b | Kristine Navarro, Data & Auth (`kristine-data-auth-lead`) | `04b-data-auth.md` |
 | 4c | Rafael Garcia, Back End (`rafael-back-end-lead`) | `04c-backend.md` |
@@ -79,7 +79,7 @@ Inside a stage, leads hand over to each other without a gate (Paolo to Andrea, C
 - 10A. Yes → start Camille, then Joaquin, then step 11.
 - 10B. No → record "Design skipped" and go to step 13.
 
-**11. Gate: approve the design?**
+**11. Gate: approve the design?** Before you ask, check Joaquin's teaser (`03-teaser.html`, `03-teaser-script.md`): made-up data only (no real client, company, person, email, figure or key); nothing beyond what `03a-ux.md` and `03-design.md` show; and it opens and works on a phone (open it at about 375px wide if you have a browser; if not, check the viewport tag and that nothing has a fixed width, and say it wasn't opened). Put any problem in your review note. Show the person the teaser with the design, and remind them it is a draft: nothing is posted or sent without their go, and work for an employer needs the employer's OK before it goes on a public site.
 - 12A. Approve → step 13.
 - 12B. Send back → re-run Camille or Joaquin with the notes, then step 11.
 - 12C. Stop.

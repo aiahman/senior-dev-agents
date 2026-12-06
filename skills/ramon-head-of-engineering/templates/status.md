@@ -12,7 +12,7 @@
 | 1c | Andrea (plan) | Not started | 01-planning.md | | |
 | 2 | Miguel (architecture) | Not started | 02-architecture.md | | |
 | 3a | Camille (UX) | Not started | 03a-ux.md | | |
-| 3b | Joaquin (UI) | Not started | 03-design.md | | |
+| 3b | Joaquin (UI) | Not started | 03-design.md, 03-teaser.html, 03-teaser-script.md | | |
 | 4a | Patricia (front end) | Not started | 04a-frontend.md | | |
 | 4b | Kristine (data and auth) | Not started | 04b-data-auth.md | | |
 | 4c | Rafael (back end) | Not started | 04c-backend.md | | |
