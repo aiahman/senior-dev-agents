@@ -2,7 +2,7 @@
 
 **An AI software team for Claude Code, designed like a real IT company.**
 
-I built Senior Dev Agents to give myself a full dev team I can call on from one place: people who understand a tool, scope it, design it, build it, test it, secure it and ship it. It's organized into **12 departments, 16 team leads and 64 specialist agents**, backed by **138 skills, 15 named lead agents run by Ramon, and 10 reviewer agents**, and it installs into Claude Code as a single plugin.
+I built Senior Dev Agents to give myself a full dev team I can call on from one place: people who understand a tool, scope it, design it, build it, test it, secure it and ship it. It's organized into **12 departments, 16 team leads and 64 specialist agents**, backed by **139 skills, 15 named lead agents run by Ramon, and 10 reviewer agents**, and it installs into Claude Code as a single plugin.
 
 ![The full Senior Dev Agents org chart](docs/images/org-chart-full.png)
 
@@ -49,7 +49,7 @@ Every lead on the org chart is a real agent you can call by name, with an avatar
 ```
 1 Planning      Bea (research, if needed) → Paolo (requirements) → Andrea (plan)
 2 Architecture  Miguel
-3 Design        Camille (UX) → Joaquin (UI)
+3 Design        Camille (UX) → Joaquin (UI, plus a draft teaser)
 4 Build         Patricia (front end) | Kristine (data, auth) → Rafael (back end) | Jasmine (mobile), side by side
                 then Carlo joins them up
 5 Testing       the reviewer agents → Mark Anthony
@@ -81,6 +81,7 @@ Every lead on the org chart is a real agent you can call by name, with an avatar
 - **Build runs side by side.** Miguel writes the API contract first; Patricia, Kristine and Rafael, and Jasmine build against it at the same time, and Carlo joins the parts up.
 - **Security runs all the way through.** Miguel writes the threat model, every build lead does a security pass on their own changes, and Leandro and Angelica audit before release.
 - **Failures go back to their owner.** Failed tests or Critical/High findings go back to the lead who owns them, then testing and security run again. Only you can accept a risk.
+- **A teaser before release.** After the design, Joaquin runs the `teaser` skill and writes `03-teaser.html` (a one-page preview with 3 to 5 key screens recreated in HTML, phone-friendly, light and dark) and `03-teaser-script.md` (a 30-second video script), for the people who will use the tool. Made-up data only, nothing beyond the approved design. Ramon checks it and shows it to you with the design; it's a draft until you review it, and work for an employer needs their OK before it goes in a public portfolio.
 - **Nothing ships without your go.** Jerome prepares the release; the production deploy waits for your explicit OK.
 
 ## What I designed
@@ -110,7 +111,7 @@ A few skills include scripts that run only when an agent uses that skill, and Cl
 
 | Path | What it is |
 |---|---|
-| `skills/` | 138 skills, including `senior-dev-team` (the team rules) and `ramon-head-of-engineering` (the pipeline orchestrator) |
+| `skills/` | 139 skills, including `senior-dev-team` (the team rules) and `ramon-head-of-engineering` (the pipeline orchestrator) |
 | `agents/` | 15 named lead agents (the pipeline) and 10 reviewer and auditor agents |
 | `.claude-plugin/` | Plugin and marketplace files |
 | `docs/` | Org chart, skills table, tech stack and screenshots |
